@@ -2,10 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>E90 330i Configurator</title>
-    <script type="module" crossorigin src="./assets/index-D0FxC8G7.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B8am6xf0.css">
+    <script type="module" crossorigin src="./assets/index-BLbV0DXP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DSJaYW3P.css">
   </head>
   <body>
     <canvas id="scene"></canvas>
@@ -21,6 +21,7 @@
     <nav class="hud" id="cams" aria-label="Camera"></nav>
 
     <aside class="hud" id="side">
+      <button id="sheet-handle" aria-label="Close the options"></button>
       <div id="panel"></div>
       <div id="summary"></div>
     </aside>
@@ -32,7 +33,10 @@
       <button class="tool" id="rolling">Spin wheels</button>
       <button class="tool" id="bonnet" title="Open the bonnet to see the engine" hidden>Bonnet</button>
       <button class="tool" id="shot">Save image</button>
+      <button class="tool" id="hide" title="Hide all menus (H)">Hide menus</button>
     </div>
+
+    <button id="menus" title="Show or hide all menus (H)">Hide menus</button>
 
     <nav class="hud" id="cats" aria-label="Category"></nav>
 
