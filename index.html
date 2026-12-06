@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E90 330i Configurator</title>
+    <script type="module" crossorigin src="./assets/index-D0FxC8G7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B8am6xf0.css">
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <header class="hud" id="title">
+      <div class="stripe"><i></i><i></i><i></i></div>
+      <div>
+        <h1 id="car-name"></h1>
+        <p id="car-paint"></p>
+      </div>
+    </header>
+
+    <nav class="hud" id="cams" aria-label="Camera"></nav>
+
+    <aside class="hud" id="side">
+      <div id="panel"></div>
+      <div id="summary"></div>
+    </aside>
+
+    <div class="hud" id="tools">
+      <div id="env" class="seg"></div>
+      <button class="tool" id="turntable" title="Turntable (R)">Turntable</button>
+      <button class="tool" id="wheelonly" title="Show one wheel on its own">Wheel studio</button>
+      <button class="tool" id="rolling">Spin wheels</button>
+      <button class="tool" id="bonnet" title="Open the bonnet to see the engine" hidden>Bonnet</button>
+      <button class="tool" id="shot">Save image</button>
+    </div>
+
+    <nav class="hud" id="cats" aria-label="Category"></nav>
+
+    <p id="standin-note">Stand-in body shape — wheels, tyres and brakes are modelled to scale</p>
+    <p id="loading-note">Loading E90 body…</p>
+
+  </body>
+</html>
